@@ -1,0 +1,24 @@
+packages:
+  - "./apps/*"
+  - "./apps/cdk/*"
+shamefullyHoist: true
+allowBuilds:
+  "@bufbuild/buf": true
+  "@parcel/watcher": false
+  "@sentry/cli": false
+  esbuild: false
+minimumReleaseAgeExclude:
+  - "@sentry/browser-utils@10.67.0"
+  - "@sentry/browser@10.67.0"
+  - "@sentry/cloudflare@10.67.0"
+  - "@sentry/core@10.67.0"
+  - "@sentry/feedback@10.67.0"
+  - "@sentry/node-core@10.67.0"
+  - "@sentry/node@10.67.0"
+  - "@sentry/opentelemetry@10.67.0"
+  - "@sentry/replay-canvas@10.67.0"
+  - "@sentry/replay@10.67.0"
+  - "@sentry/server-utils@10.67.0"
+  - "@sentry/svelte@10.67.0"
+  - "@sentry/sveltekit@10.67.0"
+  - constructs@10.7.1
