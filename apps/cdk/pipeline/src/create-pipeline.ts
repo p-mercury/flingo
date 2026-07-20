@@ -35,7 +35,7 @@ export type CreatePipelineProps = {
 
 export function createPipeline(scope: App, props: CreatePipelineProps) {
 	const BACKBONE = new BackboneStack(scope, `${props.stackPrefix}Backbone`, {
-		stackName: `${props.stackPrefix}Backbone`,
+		stackName: `Flingo${props.stackPrefix}Backbone`,
 		terminationProtection: true,
 		crossRegionReferences: true,
 		tags: props.tags,
@@ -52,7 +52,7 @@ export function createPipeline(scope: App, props: CreatePipelineProps) {
 	});
 
 	const FRONT_END = new FrontEndStack(scope, `${props.stackPrefix}FrontEnd`, {
-		stackName: `${props.stackPrefix}FrontEnd`,
+		stackName: `Flingo${props.stackPrefix}FrontEnd`,
 		crossRegionReferences: true,
 		tags: props.tags,
 		env: {
@@ -65,7 +65,7 @@ export function createPipeline(scope: App, props: CreatePipelineProps) {
 	const SOURCE_ARTIFACT = new Artifact();
 	const BUILD_ARTIFACT = new Artifact();
 
-	new Pipeline(scope, `${props.stackPrefix}Pipeline`, {
+	new Pipeline(scope, `Flingo${props.stackPrefix}Pipeline`, {
 		pipelineName: props.pipelineName,
 		rootDir: "apps/cdk/pipeline",
 		terminationProtection: true,

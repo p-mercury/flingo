@@ -7,12 +7,12 @@ createPipeline(APP, {
 	pipelineName: "flingo",
 	buildCommands: ["pnpm run forcebuild"],
 
-	stage: "DEVELOPMENT",
+	stage: "PRODUCTION",
 
 	account: "670794226643",
-	stackPrefix: "Development",
+	stackPrefix: "Production",
 	tags: {
-		Environment: "DEVELOPMENT",
+		Environment: "PRODUCTION",
 	},
 
 	hostedZoneName: "flingo.io",
