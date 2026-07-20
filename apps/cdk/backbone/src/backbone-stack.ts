@@ -4,7 +4,6 @@ import { Certificate, ICertificate } from "aws-cdk-lib/aws-certificatemanager";
 import { IPublicHostedZone, PublicHostedZone } from "aws-cdk-lib/aws-route53";
 
 import { CfnEndpoint, EventBus } from "aws-cdk-lib/aws-events";
-import { Secret } from "aws-cdk-lib/aws-secretsmanager";
 
 export interface BackboneStackProps extends StackProps {
 	readonly stage: "DEVELOPMENT" | "PRODUCTION";
@@ -13,7 +12,6 @@ export interface BackboneStackProps extends StackProps {
 	readonly hostedZoneId: string;
 	readonly namespace: string;
 	readonly hostname: string;
-	readonly activeRegions: string[];
 }
 
 export class BackboneStack extends Stack {
@@ -25,24 +23,15 @@ export class BackboneStack extends Stack {
 	readonly eventBusGlobalEndpoint: CfnEndpoint;
 	readonly primaryEventBus: EventBus;
 	readonly secondaryEventBus: EventBus;
-	readonly auth0Secret: Secret;
-	readonly activeRegions: string[];
 
 	constructor(scope: Construct, id: string, props: BackboneStackProps) {
-		const { stage, hostname, namespace, activeRegions, ...stackProps } = props;
+		const { stage, hostname, namespace, ...stackProps } = props;
 
 		super(scope, id, stackProps);
 
 		this.stage = stage;
 		this.hostname = props.hostname;
 		this.namespace = props.namespace;
-		this.activeRegions = props.activeRegions;
-
-		this.auth0Secret = new Secret(this, "Auth0Secret", {
-			replicaRegions: this.activeRegions
-				.filter((r) => r !== this.region)
-				.map((r) => ({ region: r })),
-		});
 
 		this.hostedZone = PublicHostedZone.fromPublicHostedZoneAttributes(
 			this,

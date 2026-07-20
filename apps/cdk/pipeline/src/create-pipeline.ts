@@ -16,8 +16,6 @@ import { FrontEndStack } from "@flingo/front-end";
 
 export type CreatePipelineProps = {
 	pipelineName: string;
-	repositoryArn: string;
-	branch: string;
 	buildCommands: string[];
 
 	stage: "PRODUCTION" | "DEVELOPMENT";
@@ -31,7 +29,6 @@ export type CreatePipelineProps = {
 	hostname: string;
 	certificateId: string;
 	namespace: string;
-	activeRegions: string[];
 
 	environmentVariables?: Record<string, any>;
 };
@@ -52,7 +49,6 @@ export function createPipeline(scope: App, props: CreatePipelineProps) {
 		hostname: props.hostname,
 		certificateId: props.certificateId,
 		namespace: props.namespace,
-		activeRegions: props.activeRegions,
 	});
 
 	const FRONT_END = new FrontEndStack(scope, `${props.stackPrefix}FrontEnd`, {
