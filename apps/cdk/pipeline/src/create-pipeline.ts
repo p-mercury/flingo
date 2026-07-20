@@ -108,11 +108,6 @@ export function createPipeline(scope: App, props: CreatePipelineProps) {
 									"chmod 755 /usr/local/bin/opa",
 								],
 							},
-							pre_build: {
-								commands: [
-									'echo "$DOCKER_PASSWORD" | docker login --username $DOCKER_USERNAME --password-stdin',
-								],
-							},
 							build: {
 								commands: props.buildCommands,
 							},
