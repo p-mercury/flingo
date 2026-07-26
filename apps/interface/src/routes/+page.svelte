@@ -157,7 +157,7 @@
 		margin: 0;
 
 		div {
-			font-size: 1.1rem;
+			font-size: 0.9rem;
 			box-sizing: border-box;
 			height: 100%;
 			width: 100%;
