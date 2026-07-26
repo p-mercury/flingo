@@ -4,16 +4,50 @@
 	let bingo = $state(false);
 
 	const size = 5;
-	let grid = $state(
-		getFields(size * size).reduce<{ label: string; selected: boolean }[][]>(
-			(rows, item, i) => {
-				if (i % size === 0) rows.push([]);
-				rows[rows.length - 1].push({ label: item, selected: false });
-				return rows;
-			},
-			[],
-		),
-	);
+	const storageKey = "bingo-grid";
+
+	function generateGrid(): { label: string; selected: boolean }[][] {
+		return getFields(size * size).reduce<
+			{ label: string; selected: boolean }[][]
+		>((rows, item, i) => {
+			if (i % size === 0) rows.push([]);
+			rows[rows.length - 1].push({ label: item, selected: false });
+			return rows;
+		}, []);
+	}
+
+	function loadGrid(): { label: string; selected: boolean }[][] {
+		if (typeof localStorage !== "undefined") {
+			const stored = localStorage.getItem(storageKey);
+			if (stored) {
+				try {
+					const parsed = JSON.parse(stored);
+					// Basic sanity check that it matches the expected size
+					if (
+						Array.isArray(parsed) &&
+						parsed.length === size &&
+						parsed.every(
+							(row: unknown) => Array.isArray(row) && row.length === size,
+						)
+					) {
+						return parsed;
+					}
+				} catch {
+					// ignore parse errors and fall back to generating a new grid
+				}
+			}
+		}
+
+		return generateGrid();
+	}
+
+	let grid = $state(loadGrid());
+
+	$effect(() => {
+		if (typeof localStorage !== "undefined") {
+			localStorage.setItem(storageKey, JSON.stringify(grid));
+		}
+	});
 
 	$effect(() => {
 		let newBingo = false;
@@ -80,6 +114,10 @@
 	</div>
 </div>
 
+<button class="generate" onclick={() => (grid = generateGrid())}>
+	Generate new
+</button>
+
 {#if bingo}
 	<h2>Bingo</h2>
 {/if}
@@ -112,7 +150,7 @@
 		gap: 0.4rem;
 	}
 
-	button {
+	.grid button {
 		border: none;
 		border-radius: 1rem;
 		padding: 0;
@@ -134,6 +172,22 @@
 			div {
 				background-color: mediumseagreen;
 			}
+		}
+	}
+
+	.generate {
+		position: fixed;
+		top: 1rem;
+		right: 1rem;
+		padding: 0.6rem 1.2rem;
+		font-size: 1rem;
+		border: 2px solid black;
+		border-radius: 0.5rem;
+		background-color: white;
+		cursor: pointer;
+
+		&:hover {
+			background-color: #f0f0f0;
 		}
 	}
 

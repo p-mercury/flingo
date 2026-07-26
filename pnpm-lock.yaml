@@ -15,22 +15,22 @@ importers:
         version: 3.0.2(prettier@3.9.6)
       prettier-plugin-svelte:
         specifier: ^4.1.1
-        version: 4.1.1(prettier@3.9.6)(svelte@5.56.7)
+        version: 4.1.1(prettier@3.9.6)(svelte@5.56.8)
       turbo:
-        specifier: ^2.10.6
-        version: 2.10.6
+        specifier: ^2.10.7
+        version: 2.10.7
 
   apps/cdk/backbone:
     dependencies:
       "@aws-cdk/aws-lambda-go-alpha":
-        specifier: ^2.262.0-alpha.0
-        version: 2.262.0-alpha.0(aws-cdk-lib@2.262.0(constructs@10.7.1))(constructs@10.7.1)
+        specifier: ^2.262.1-alpha.0
+        version: 2.262.1-alpha.0(aws-cdk-lib@2.262.1(constructs@10.7.1))(constructs@10.7.1)
       "@types/node":
         specifier: ^26.1.1
         version: 26.1.1
       aws-cdk-lib:
-        specifier: ^2.262.0
-        version: 2.262.0(constructs@10.7.1)
+        specifier: ^2.262.1
+        version: 2.262.1(constructs@10.7.1)
       constructs:
         specifier: ^10.7.1
         version: 10.7.1
@@ -47,8 +47,8 @@ importers:
         specifier: ^26.1.1
         version: 26.1.1
       aws-cdk-lib:
-        specifier: ^2.262.0
-        version: 2.262.0(constructs@10.7.1)
+        specifier: ^2.262.1
+        version: 2.262.1(constructs@10.7.1)
       constructs:
         specifier: ^10.7.1
         version: 10.7.1
@@ -66,16 +66,16 @@ importers:
         version: link:../front-end
       "@flit/cdk-pipeline":
         specifier: ^2.6.0
-        version: 2.6.0(aws-cdk-lib@2.262.0(constructs@10.7.1))(constructs@10.7.1)
+        version: 2.6.0(aws-cdk-lib@2.262.1(constructs@10.7.1))(constructs@10.7.1)
       "@types/node":
         specifier: ^26.1.1
         version: 26.1.1
       aws-cdk:
-        specifier: ^2.1132.1
-        version: 2.1132.1
+        specifier: ^2.1133.0
+        version: 2.1133.0
       aws-cdk-lib:
-        specifier: ^2.262.0
-        version: 2.262.0(constructs@10.7.1)
+        specifier: ^2.262.1
+        version: 2.262.1(constructs@10.7.1)
       constructs:
         specifier: ^10.7.1
         version: 10.7.1
@@ -89,8 +89,8 @@ importers:
   apps/interface:
     dependencies:
       "@ai-sdk/openai":
-        specifier: ^4.0.19
-        version: 4.0.19(zod@4.4.3)
+        specifier: ^4.0.20
+        version: 4.0.20(zod@4.4.3)
       "@aws-lambda-powertools/logger":
         specifier: ^2.34.0
         version: 2.34.0
@@ -114,55 +114,55 @@ importers:
         version: 2.5.1
       "@flit/sveltekit-adapter-cdk":
         specifier: ^2.5.0
-        version: 2.5.0(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))(constructs@10.7.1)(svelte@5.56.7)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6))
+        version: 2.5.0(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))(constructs@10.7.1)(svelte@5.56.8)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0))
       "@open-policy-agent/opa-wasm":
         specifier: ^1.10.0
         version: 1.10.0
       "@sentry/sveltekit":
-        specifier: ^10.67.0
-        version: 10.67.0(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@sveltejs/kit@2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))(svelte@5.56.7)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6))
+        specifier: ^10.68.0
+        version: 10.68.0(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@sveltejs/kit@2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))(svelte@5.56.8)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0))
       "@svelte-put/inline-svg":
         specifier: ^4.0.2
-        version: 4.0.2(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6))
+        version: 4.0.2(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0))
       "@sveltejs/adapter-static":
         specifier: ^3.0.10
-        version: 3.0.10(@sveltejs/kit@2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))(svelte@5.56.7)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))
+        version: 3.0.10(@sveltejs/kit@2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))(svelte@5.56.8)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))
       "@sveltejs/kit":
         specifier: ^2.70.1
-        version: 2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))(svelte@5.56.7)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6))
+        version: 2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))(svelte@5.56.8)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0))
       "@sveltejs/vite-plugin-svelte":
         specifier: ^7.2.0
-        version: 7.2.0(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6))
+        version: 7.2.0(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0))
       "@vitejs/plugin-basic-ssl":
         specifier: ^2.3.0
-        version: 2.3.0(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6))
+        version: 2.3.0(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0))
       "@wuchale/svelte":
         specifier: ^0.20.5
-        version: 0.20.5(svelte@5.56.7)
+        version: 0.20.5(svelte@5.56.8)
       ai:
-        specifier: ^7.0.36
-        version: 7.0.36(zod@4.4.3)
+        specifier: ^7.0.37
+        version: 7.0.37(zod@4.4.3)
       minisearch:
         specifier: ^7.2.0
         version: 7.2.0
       sass:
-        specifier: ^1.101.6
-        version: 1.101.6
+        specifier: ^1.102.0
+        version: 1.102.0
       svelte:
-        specifier: ^5.56.7
-        version: 5.56.7
+        specifier: ^5.56.8
+        version: 5.56.8
       svelte-check:
         specifier: ^4.7.3
-        version: 4.7.3(picomatch@4.0.5)(svelte@5.56.7)(typescript@6.0.3)
+        version: 4.7.3(picomatch@4.0.5)(svelte@5.56.8)(typescript@6.0.3)
       sveltekit-superforms:
         specifier: ^2.30.2
-        version: 2.30.2(@sveltejs/kit@2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))(svelte@5.56.7)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))(svelte@5.56.7)(typescript@6.0.3)
+        version: 2.30.2(@sveltejs/kit@2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))(svelte@5.56.8)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))(svelte@5.56.8)(typescript@6.0.3)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
       vite:
         specifier: ^8.1.5
-        version: 8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)
+        version: 8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)
       wuchale:
         specifier: ^0.25.6
         version: 0.25.6
@@ -171,19 +171,19 @@ importers:
         version: 4.4.3
 
 packages:
-  "@ai-sdk/gateway@4.0.27":
+  "@ai-sdk/gateway@4.0.28":
     resolution:
       {
-        integrity: sha512-gqTMvV0N8/JirIZ3OzwjSZRYxzwZu/PeOFCKb8NB9fstWH39tI+L6CkeMNVou5/HCKEYAw6RCOHW59Vhquv8vA==,
+        integrity: sha512-ee9TsNO3mkgHDWmTmJ8Fvltr6PFh52zhrV2+FaKJY3F3iu7kWZi5tCRJCR1HVhhlpj6lHniUb28nLQdPHkA/1Q==,
       }
     engines: { node: ">=22" }
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
-  "@ai-sdk/openai@4.0.19":
+  "@ai-sdk/openai@4.0.20":
     resolution:
       {
-        integrity: sha512-Mp0yj3YfmD1UHptjzQcWUjYSSVh8WMvQ2sj5CCrevOkJcADyz15TesnOl/Ncdc2xB0wXwQ2y0EEkKwsAFkva9w==,
+        integrity: sha512-/Hu+btLIO2zuYqCp//vBBAGdM/BeN4gds+NWrlv7Y9WrcTXwnEEwh6P3QZIWh2Tt1I1lswuDIpAJ4t/c/rws3Q==,
       }
     engines: { node: ">=22" }
     peerDependencies:
@@ -205,17 +205,17 @@ packages:
       }
     engines: { node: ">=22" }
 
-  "@apm-js-collab/code-transformer-bundler-plugins@0.7.2":
+  "@apm-js-collab/code-transformer-bundler-plugins@0.7.1":
     resolution:
       {
-        integrity: sha512-GvpKWDmzBFzbtVElU+tEDMDYyMY8SnMH4NNwwlUQioNHZvE6sSuHEqNkfU3iYhWL+/XO5Ej+MzhVJoqM10NYCQ==,
+        integrity: sha512-Yidf5GOl60db80UxUtNdKK3pnY7obU/gs0xOfA0SCdnvVLMCvfYIer/egC3TqpPiT0Jg22eg3RlzcO+zKfPMcA==,
       }
     engines: { node: ">=18.0.0" }
 
-  "@apm-js-collab/code-transformer@0.18.0":
+  "@apm-js-collab/code-transformer@0.18.1":
     resolution:
       {
-        integrity: sha512-aN3Oq8r1J3gPJtCwErP664gM0+HhM1I1lujPr9TMTCcEl/joQQbpGpeMdts9B1+W2wHMsvioDMv5F4PvMWE6gw==,
+        integrity: sha512-u1Hb6bHjWtkSpiprwVP6YaHC1DTN4RAU3zYkUDUe7WMnJwdyU1pwTL9dFKiSJB9IiLue/EQovmyx6xhU7FFtAQ==,
       }
     hasBin: true
 
@@ -249,20 +249,20 @@ packages:
         integrity: sha512-pDiuqH+qY3zM9lhhLjbKJ1tnKOHzQ2V4Wr/3qsxyKeKAkuPMI/BVGvZG1PbrikUw949cGVTfVEt4ETKKYnrj0Q==,
       }
 
-  "@aws-cdk/aws-lambda-go-alpha@2.262.0-alpha.0":
+  "@aws-cdk/aws-lambda-go-alpha@2.262.1-alpha.0":
     resolution:
       {
-        integrity: sha512-NCyjOEe+nqmnWGbk1eE5tsokajkZ6mg3CN/roa8z6Is0oTKwe+K5V9bDZDu4qcIU9r4wlU7B3orK4dIvTxnfOw==,
+        integrity: sha512-eXZT6ZkZTOpne6ZFISHKKE3tsy8CTvv6Tpkz4tM6iYYvioPX6GGczCE7H5IPN9RBDsHc/jp2KlyVM6ImBA0njQ==,
       }
     engines: { node: ">= 20.0.0" }
     peerDependencies:
-      aws-cdk-lib: ^2.262.0
+      aws-cdk-lib: ^2.262.1
       constructs: ^10.5.0
 
-  "@aws-cdk/cloud-assembly-schema@54.13.0":
+  "@aws-cdk/cloud-assembly-schema@54.14.0":
     resolution:
       {
-        integrity: sha512-C6LS1YxugR7j6BPVjhVsWRu/VNN8eoGDOf7dHafPviz6Y5Nv/FjVIGIPoC6jJmgJcea7VOM9TPHbBEwapCUySg==,
+        integrity: sha512-JCZCzgp3SuXQVljaKqXnttHzcezEHt9Ag/YipK0XwUFD+Iz2T4jY7gUc3pA25Uq6pzY2n9DvO/nEU++dPXW4Rw==,
       }
     engines: { node: ">= 18.0.0" }
     bundledDependencies:
@@ -1341,24 +1341,24 @@ packages:
         integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==,
       }
 
-  "@sentry/browser-utils@10.67.0":
+  "@sentry/browser-utils@10.68.0":
     resolution:
       {
-        integrity: sha512-HUzaf0xAnPAB+OHBkD7N1Py+CTbD5InHulQ/pdhX4JctWtxuwD8odMD1LzdPnW8J6gVHlDVvcVBR8mXMZYSLSw==,
+        integrity: sha512-be8VtdjCngKc77cstJeV+gO15iH+blyXpBDk8yOehmtX4BkFO33mfTMNCWVR2LA0oOxjIHWRAhf77fIUEhzxPg==,
       }
     engines: { node: ">=18" }
 
-  "@sentry/browser@10.67.0":
+  "@sentry/browser@10.68.0":
     resolution:
       {
-        integrity: sha512-/ZhsAvte4rYhg0A0RtSFFgAgXhyMOfQIeOAfMfptN+X6IVSYOfkA9jtrP+Ej4+6vlaUFWRir1HweF56y63dEEA==,
+        integrity: sha512-8xVgk7oG2lajXnbXF6a7H1xMZ/U6icqSldHGzQu1+bajfrK8Gan9ULG/Xsj1VM1LlNeK6/7znDJ3u1jgvIwznw==,
       }
     engines: { node: ">=18" }
 
-  "@sentry/bundler-plugins@10.67.0":
+  "@sentry/bundler-plugins@10.68.0":
     resolution:
       {
-        integrity: sha512-HKLhbMZJsabZlXTog8CTa1ReeDW/mf1cwN7O8K+DKhe/kGHB3whHRseqsyjxyJwPdzC/0lM+8rgfqgxpc7jR9A==,
+        integrity: sha512-XWv7asJuTTUSlacROvqcIFKuNxAf3PYL/mdjMBhBwp3rJ4vMkA73jqNPjqCTm726cHs/Y4yadbbFA/OZLPWzeg==,
       }
     engines: { node: ">= 18" }
     peerDependencies:
@@ -1449,16 +1449,19 @@ packages:
     engines: { node: ">= 10" }
     hasBin: true
 
-  "@sentry/cloudflare@10.67.0":
+  "@sentry/cloudflare@10.68.0":
     resolution:
       {
-        integrity: sha512-QNaHgNKBevqJ8JgaBDwNm6kkQQICuxCvLEAvzF3uC3MFlHrx2X1pMa8SwHU65rPCLumGRyWJxTrQgpmHwGbgaQ==,
+        integrity: sha512-IcSjfncUSkisoZy66SbLMb4gtH+Jr9mS02DIqjuz3JsrKnkxFaQIBiosoDTgHlCMWFIEU5M4MpErYZ1dzJpo6Q==,
       }
     engines: { node: ">=18" }
     peerDependencies:
       "@cloudflare/workers-types": ^4.x || ^5.x
+      wrangler: ^4.x
     peerDependenciesMeta:
       "@cloudflare/workers-types":
+        optional: true
+      wrangler:
         optional: true
 
   "@sentry/conventions@0.16.0":
@@ -1468,24 +1471,24 @@ packages:
       }
     engines: { node: ">=14" }
 
-  "@sentry/core@10.67.0":
+  "@sentry/core@10.68.0":
     resolution:
       {
-        integrity: sha512-b6U3pJ8AUvN9aouq0vl+VZI8KT8RslBsfGMFuNwRr313zOmdmFJBZqTiUw9VGgJ2jGKxLO9alm9rlxBfX4hf+w==,
+        integrity: sha512-5Amhx8ltVz7vb1bRGyf3c4J69/iHW8R/H+SJxTRILHlsSOBrnVVc/IQEYDC6PTRdRdZ3x2u7RVjxZi2Mhe525g==,
       }
     engines: { node: ">=18" }
 
-  "@sentry/feedback@10.67.0":
+  "@sentry/feedback@10.68.0":
     resolution:
       {
-        integrity: sha512-I4ML2/SF3enwikb6ZSoRiqolQrx0zSzTSnUgwCmugICF/jpHW0th1pCray9R+t1Zzibw/Dpj4t/DNXaSDRa2MA==,
+        integrity: sha512-XbdcXiBnpC3vgw46eHOPeD/ZQ+XzluP75ubdUcaPDW02hCh2nsdXiwjZ2DBImbpvIpTbJgjHf/sIlHWvcZJ2Mg==,
       }
     engines: { node: ">=18" }
 
-  "@sentry/node-core@10.67.0":
+  "@sentry/node-core@10.68.0":
     resolution:
       {
-        integrity: sha512-dBHHRwZyan1pOnFJ+sNBvR8TkXbZAfZU/jpxmALS3JZ2/8AGR7cQKL+b7SleKuJ7iUDZyklN3Nqi0i5JkcA+HA==,
+        integrity: sha512-VreORXnruy8A2SyprZKENAq3ArGwn35KPewLQSQ5dgDXSFtUj2scLuzZoVsZ/Uyt83td0WPvD6Lv0X7MvSYAMQ==,
       }
     engines: { node: ">=18" }
     peerDependencies:
@@ -1506,17 +1509,17 @@ packages:
       "@opentelemetry/sdk-trace-base":
         optional: true
 
-  "@sentry/node@10.67.0":
+  "@sentry/node@10.68.0":
     resolution:
       {
-        integrity: sha512-SFKpZGqOCEFSmP93NdDP6ikZp4NS7A/JR8+2ofK3jF6Y9Vyox7pX0pxdOnPLpFcPtMybMahfWqSAWJvsFs4RmA==,
+        integrity: sha512-bnvRzEehquG/894DD3BWNCBUbDWsLQfYPU+SNCMd6G4Ext75RthVkRs8R0sRaE6b8Tw9HSEgySHL834Tf8lVsA==,
       }
     engines: { node: ">=18" }
 
-  "@sentry/opentelemetry@10.67.0":
+  "@sentry/opentelemetry@10.68.0":
     resolution:
       {
-        integrity: sha512-oLTOrAK1rOqmYRktOJZwz37B1seXPx1W2FTMVtzTVNjMFA/LZwGzePeZzhUOgzZgfLHixMd/ceWtGqoxAndcjQ==,
+        integrity: sha512-JDNH9dacX0MSi7FRvabPCJUAXRMTe16bE/Gajc/7Gfcw7Rwvo4DZ0nd162PCSAW9QoEjUT12upDehEHJuFmsXg==,
       }
     engines: { node: ">=18" }
     peerDependencies:
@@ -1524,40 +1527,40 @@ packages:
       "@opentelemetry/core": ^1.30.1 || ^2.1.0
       "@opentelemetry/sdk-trace-base": ^1.30.1 || ^2.1.0
 
-  "@sentry/replay-canvas@10.67.0":
+  "@sentry/replay-canvas@10.68.0":
     resolution:
       {
-        integrity: sha512-neNA4T6MFtZzMdKYetiR+LZd9BNSd0q2szMn0wk+A15PqHE/IN7a34V6JZc9rCtmzB0wldh0eWGOBb49MSNKjA==,
+        integrity: sha512-HusYcr+He+ohnUDHunYrc5St6vdDnBXpUAndnT5ReyUMVSCiWKfY3paXowU/0787HwYfxdcpZgwC5u79+XbEIg==,
       }
     engines: { node: ">=18" }
 
-  "@sentry/replay@10.67.0":
+  "@sentry/replay@10.68.0":
     resolution:
       {
-        integrity: sha512-nkEUgPCR82EcyJkCf3XCE9H0R5KisCqyCAaSGxe7NpAoQbvASHx4MUNgXVAn+D0M494gvPZh6lFH7JgzqTcSqQ==,
+        integrity: sha512-ZoG2n16vbkx4GWSCnLIqUUN9xlUmccQFbQ2US2rhruQeHTUnHl/ukr8NHOQXZaEbwKyMkX9bEMwfmZHJm+wSTQ==,
       }
     engines: { node: ">=18" }
 
-  "@sentry/server-utils@10.67.0":
+  "@sentry/server-utils@10.68.0":
     resolution:
       {
-        integrity: sha512-GQ9t+RSTx5s3b/aZrLFuL4nrwPLMah5NiZk5cjxJmgmOSgm3nMdO8gdqCedDch5B13F3YsxtaQYjSJnzLz8M5A==,
+        integrity: sha512-lp1ZSs1auw7HrCESSYt/n4dOUaKPVUIAKyVYRk6xVr4bMIN3RPub/H5Wm7QPj9CpXVC5bQFvB6+dHZXz809oMg==,
       }
     engines: { node: ">=18" }
 
-  "@sentry/svelte@10.67.0":
+  "@sentry/svelte@10.68.0":
     resolution:
       {
-        integrity: sha512-qVAgbSnQkKJcBz2QX6qm5GQmgEEYoye29A8jYdofuQb6p1lbH0FPtbzT/95mqT/uayRAlswNnG+8JV4WfYCJ5w==,
+        integrity: sha512-3PzjhvelZFYmt0WkHF8tPpBRLlbBjb7TFeqUEheiMoQ4L87h+xmIu3QkRxKnp8gtzimNdT5n7arX561Ni7AZ5g==,
       }
     engines: { node: ">=18" }
     peerDependencies:
       svelte: 3.x || 4.x || 5.x
 
-  "@sentry/sveltekit@10.67.0":
+  "@sentry/sveltekit@10.68.0":
     resolution:
       {
-        integrity: sha512-TVCKh577qzfrF/Tu0vd6XUU0ArAM1cFWlj4VyU6gDxtmnPdNkH62feQTjnXDuezUHL9fXs+EJqPzNWvr31yT2Q==,
+        integrity: sha512-DGYspA0FfAb//OBac2qCZpZ3Z79e7d9HkLwU6wkUvTkluC83si3qb0trskons8hh2p/gEWbPhVLUh2++yQIkpA==,
       }
     engines: { node: ">=18" }
     peerDependencies:
@@ -1642,10 +1645,10 @@ packages:
       typescript:
         optional: true
 
-  "@sveltejs/load-config@0.2.0":
+  "@sveltejs/load-config@0.2.1":
     resolution:
       {
-        integrity: sha512-1LgZ/qUqSoq+QorD83lk2hka79Px0wXNW2q5V1nZlxGhQgw1jrsIbVz5YiCeucVLo4XvFLjXukUaQjIiqowkcg==,
+        integrity: sha512-5m3B2cbqQ4TbwW6Xkh66Ntw6dD7gNc77cCxABTTesWcq9jxIzMgTk97pZx5vEtvQx8iokgi7GIphqZe+PGwcZA==,
       }
     engines: { node: ">= 18.0.0" }
 
@@ -1659,50 +1662,50 @@ packages:
       svelte: ^5.46.4
       vite: ^8.0.0-beta.7 || ^8.0.0
 
-  "@turbo/darwin-64@2.10.6":
+  "@turbo/darwin-64@2.10.7":
     resolution:
       {
-        integrity: sha512-S+yIyZkmjYBQbIM7sTqMAwnLeMjSK60Q9grUDPbTWvkRjbsn5k1Rt5sPvTX80M4PnlYQBwLiYsjlu6tHsuIqQQ==,
+        integrity: sha512-/c9cSBRermWDv85oufLhoH6XRLOVbvzJLRd+WLyfJCP+i0HFLQj4PVNDrHcY17/ve5l8X0Oua4bJBqJUgJPnZA==,
       }
     cpu: [x64]
     os: [darwin]
 
-  "@turbo/darwin-arm64@2.10.6":
+  "@turbo/darwin-arm64@2.10.7":
     resolution:
       {
-        integrity: sha512-gnS8G78EjvJzDc1+tFES5BYXdlF+292n+h57G9G+5LJYelRh195f4Ed22RCo4EFIbI4Du9S5xfE9YjrqhoZaxQ==,
+        integrity: sha512-8lpCCGWZBl9PIF8w8f2iEWrLMbHBWIfJeV6l2UEGqysD6HRIM4ySj/8R7HGEzbECJ4r/gnJcHmxEoG8yjFe64A==,
       }
     cpu: [arm64]
     os: [darwin]
 
-  "@turbo/linux-64@2.10.6":
+  "@turbo/linux-64@2.10.7":
     resolution:
       {
-        integrity: sha512-lPv5AVkzvhs4z6Isr2ZE2UYt9Ndym5aWSMEIRh9OROnAdyEG1CFugJwAn/aFuDMmiCoHasyvD5tTDmVVTTrYxw==,
+        integrity: sha512-Midw9Ed00yw9rqkWN82fY3LmLNFQ6yiL1GXB56DJKUEjWaEd27zh7ohCxzzrjfjQVrEeVWd3UPytTAV16XDQlA==,
       }
     cpu: [x64]
     os: [linux]
 
-  "@turbo/linux-arm64@2.10.6":
+  "@turbo/linux-arm64@2.10.7":
     resolution:
       {
-        integrity: sha512-yeQ24es8pz+FhZxt25HIXj4ml7HpWMrmOL1BtCP4XUz7mBJZdAfC7z7HGF+wPSUZoKmoSZbL4r4QWbRddhPZIQ==,
+        integrity: sha512-UVEy+MW/xn4BcsiV3v3uv0/oObyaQgVtRT+Jj4WE53rNH05VEYEc1Z13q3zV6276wCZR4Yxc4hiTTcjw7PjSpg==,
       }
     cpu: [arm64]
     os: [linux]
 
-  "@turbo/windows-64@2.10.6":
+  "@turbo/windows-64@2.10.7":
     resolution:
       {
-        integrity: sha512-JiFscBN83F43VG3oM+QU2LvgHcf11tgirLJ3c1QDJBtulTCbDwupzIjqB9yBlfiMWAe6g3ssD6gqLP6a4g7FzA==,
+        integrity: sha512-l2nH9KGLV46SWjcXvyc2+xo5gdf5J0NVADknQk9OCJhzJBpiNl/byd26yIfwZBjLupdqT6UOdPhPxcpUPxRykQ==,
       }
     cpu: [x64]
     os: [win32]
 
-  "@turbo/windows-arm64@2.10.6":
+  "@turbo/windows-arm64@2.10.7":
     resolution:
       {
-        integrity: sha512-emWVdriXsaSVS5VXJxy4DppQ0UnGD+PUKu40DGjC3E5JXeoszL09B/1xU6B+Y8lJQg38cFoaB1NqGC4ayY5SQQ==,
+        integrity: sha512-qjE1apG6RThuX49vUJd5ks2dV2ndXC2qktDChQonFMvUzrMrEnZMQzO+IgxBiYq1j+NbXQcRwj84nGnk1TBw1g==,
       }
     cpu: [arm64]
     os: [win32]
@@ -1874,10 +1877,10 @@ packages:
       }
     engines: { node: ">= 6.0.0" }
 
-  ai@7.0.36:
+  ai@7.0.37:
     resolution:
       {
-        integrity: sha512-1XJjua58GVQ0CyO2Xbioyladt85x71Joup2U8qKrjHUl8tHYwrDw8iFRtav6e94AxSVCn9FVgTS17oX1OCquKA==,
+        integrity: sha512-stF+SEQJgKY3Qfe3FwNzqUrehHviOp2l7LemoI8YMOa0Zk5PxKsRNgUk3cHXz0RAue9RRyCAis2fz6LSCP6EKw==,
       }
     engines: { node: ">=22" }
     peerDependencies:
@@ -1909,10 +1912,10 @@ packages:
       }
     hasBin: true
 
-  aws-cdk-lib@2.262.0:
+  aws-cdk-lib@2.262.1:
     resolution:
       {
-        integrity: sha512-6zRVoWRd8kQs9ZZ9xhERSm36W8uWS2vW3/g9Zx0xlhvRRiUwTc80bzfJkohKGdT/5AOW+wy6fSDvohavG94pcA==,
+        integrity: sha512-B6YP4r6ojUZCDhl+qBu/CrWzcipR8sIgshcqYvgw013sghPXmVkYdJ3yuI9+DKML3YLSjQrHy1nGJs+Nqq7JCg==,
       }
     engines: { node: ">= 20.0.0" }
     peerDependencies:
@@ -1931,10 +1934,10 @@ packages:
       - yaml
       - mime-types
 
-  aws-cdk@2.1132.1:
+  aws-cdk@2.1133.0:
     resolution:
       {
-        integrity: sha512-qOueRxzoOQzqziGK8ON0P+YCW5gkm+SLnSXni2E1IgblBybscrhvp5bKkA0PDoTESZM9nceN5O5+7qK24jjYUg==,
+        integrity: sha512-DGlCBwqxSHTe1u/IoT5WV+Bbd2K3UhwFHsdMqb2nQa1fkJmaQgoNFu0It+p3HxyMWeW+gKsVzT5KcjQPQ6Kzuw==,
       }
     engines: { node: ">= 18.0.0" }
     hasBin: true
@@ -1961,12 +1964,12 @@ packages:
     engines: { node: ">=6.0.0" }
     hasBin: true
 
-  brace-expansion@5.0.7:
+  brace-expansion@5.0.8:
     resolution:
       {
-        integrity: sha512-7oFy703dxfY3/NLxC1fh2SUCQ0H9rmAY+5EpDVfXjUTTs+HEwR2nYaqLv+GWcTsumwxPfiz6CzCNkwXwBUwqCA==,
+        integrity: sha512-JZyDyq3D4AUifKTPOB7DELf6XsB3WdPuNxCtob1vFXPsSXhdAiHBWJ/tJ8HAc9aH84BK+5JFZLNkJKx3G9kzQg==,
       }
-    engines: { node: 18 || 20 || >=22 }
+    engines: { node: 20 || >=22 }
 
   browserslist@4.28.7:
     resolution:
@@ -2149,10 +2152,10 @@ packages:
         integrity: sha512-jhYFe0zTlIRqYFrKTS+6luhmS/Tm0f+JLo0K9KUxvtFab1SUGEszQi2ehOP6QzAZvy831lDmTwwzvVDZSPNz3g==,
       }
 
-  electron-to-chromium@1.5.395:
+  electron-to-chromium@1.5.396:
     resolution:
       {
-        integrity: sha512-7zt9Aw+SrmxLWLN0zhaTWZQiCdryLVrYTq5R7iZakLvi2UQPYMMsROYV/2qVCzMeCiSXHwKOU+sZ4zOVVlrtKA==,
+        integrity: sha512-yHiw2Y3C3H9U6TMbOfoWK/BPreiOPXRfTWPBwQBoZG6/8TB6eOPnsy5oaRYuatR7Fw2SJ4kKforgufeo7fq0EQ==,
       }
 
   empathic@2.0.1:
@@ -2773,10 +2776,10 @@ packages:
         integrity: sha512-r6Q21sKsY1AjTVVjOuU02VYKVNQGJNQHjTIvs4dEbeuuYfxgYk/DGD2mqqq4RDaVkwdSq0VEtmQUOPe/wH8X3g==,
       }
 
-  postcss@8.5.22:
+  postcss@8.5.23:
     resolution:
       {
-        integrity: sha512-KBDEIpLrvpv16pp3K0Fw+UCoZfopFjjgeB+0tA/aaThfEE74kKDLrgg603YvOWJyg3+WYtyq3xYsQWsIyZlPqQ==,
+        integrity: sha512-g50586zr4bZmwFiTlflMu8E0bDTb5I5gertgwAKmsdUlTQIhZtunzUlD1WSzwcVWPoAVpsrA6vlfCD7oXvRwgg==,
       }
     engines: { node: ^10 || ^12 || >=14 }
 
@@ -2876,10 +2879,10 @@ packages:
       }
     engines: { node: ">=6" }
 
-  sass@1.101.6:
+  sass@1.102.0:
     resolution:
       {
-        integrity: sha512-j8qYug9WuX19eU5sxJWQlbR8RYhKgXiOYgGjkJRkcW35c3neWtxPdcUW0saN6Od2L0aqEp0AmH9R/QeAxrffMQ==,
+        integrity: sha512-NSOyTnaQF7rTAEOtI2fwb386vL+akyiQLBZu8Na7hXCb+umJy0GAqlcMIaqACZ6Z1VgTBS4K9PG6B3IdjHGJsw==,
       }
     engines: { node: ">=20.19.0" }
     hasBin: true
@@ -2997,10 +3000,10 @@ packages:
     peerDependencies:
       svelte: ^3.0.0 || ^4.0.0 || ^5.0.0-next.1
 
-  svelte@5.56.7:
+  svelte@5.56.8:
     resolution:
       {
-        integrity: sha512-5qERUZX80oQj6XrDMUmD2Uhd/cIpCPDWWKBK3ZHmyRUC9apPyamWM8xMo31mbWsIQxwG2hVoSnOJ/EcnhVkkzQ==,
+        integrity: sha512-PY8LOw7xP6c8IOiVqdo0sbbZVYhXRSfklOQLAUyGBKqjTX0wx/z4l/9J+PmBpmlLnxzEb1NqltxQ5/wZme/Cmg==,
       }
     engines: { node: ">=18" }
 
@@ -3082,10 +3085,10 @@ packages:
         integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==,
       }
 
-  turbo@2.10.6:
+  turbo@2.10.7:
     resolution:
       {
-        integrity: sha512-3VfH7fK7WQ/ZHYjvfWyVnPRpcNaX3ZqXfGDMdc82eGdM0ESATyxFK4R4PM3wNsVFsdkUFZ4pZpkNeG37dxOv+g==,
+        integrity: sha512-GHx6WExIFSKNJ5qMlzDpXBXlu9ApxaMjqxAVrCNcW94xf/+uqgIz41SAuRUMbXva2ExNAaY/h8V0q90SWSzmRw==,
       }
     hasBin: true
 
@@ -3096,10 +3099,10 @@ packages:
       }
     engines: { node: ">=12.20" }
 
-  typebox@1.3.6:
+  typebox@1.3.8:
     resolution:
       {
-        integrity: sha512-Sc8RA0NCMEFmApHNU9ZMzqcpQj46She44J8ffpLM/bdhLNUZKq7DJumcLcsFx1gRmDfQPgCgOmFFJ7rcnfWNyA==,
+        integrity: sha512-xYaJgF0KMvBViKWRaKTAtfR6sDt/yH6xAjGAHXYJxKxUF4pVyPXZZhIlwOg6cDIE81N7L0pyIHs136RHBm6rLQ==,
       }
 
   typescript@6.0.3:
@@ -3322,14 +3325,14 @@ packages:
       }
 
 snapshots:
-  "@ai-sdk/gateway@4.0.27(zod@4.4.3)":
+  "@ai-sdk/gateway@4.0.28(zod@4.4.3)":
     dependencies:
       "@ai-sdk/provider": 4.0.3
       "@ai-sdk/provider-utils": 5.0.12(zod@4.4.3)
       "@vercel/oidc": 3.2.0
       zod: 4.4.3
 
-  "@ai-sdk/openai@4.0.19(zod@4.4.3)":
+  "@ai-sdk/openai@4.0.20(zod@4.4.3)":
     dependencies:
       "@ai-sdk/provider": 4.0.3
       "@ai-sdk/provider-utils": 5.0.12(zod@4.4.3)
@@ -3347,14 +3350,14 @@ snapshots:
     dependencies:
       json-schema: 0.4.0
 
-  "@apm-js-collab/code-transformer-bundler-plugins@0.7.2":
+  "@apm-js-collab/code-transformer-bundler-plugins@0.7.1":
     dependencies:
-      "@apm-js-collab/code-transformer": 0.18.0
+      "@apm-js-collab/code-transformer": 0.18.1
       es-module-lexer: 2.3.1
       magic-string: 0.30.21
       module-details-from-path: 1.0.4
 
-  "@apm-js-collab/code-transformer@0.18.0":
+  "@apm-js-collab/code-transformer@0.18.1":
     dependencies:
       "@types/estree": 1.0.9
       astring: 1.9.0
@@ -3365,7 +3368,7 @@ snapshots:
 
   "@apm-js-collab/tracing-hooks@0.13.0":
     dependencies:
-      "@apm-js-collab/code-transformer": 0.18.0
+      "@apm-js-collab/code-transformer": 0.18.1
       debug: 4.4.3
       module-details-from-path: 1.0.4
     transitivePeerDependencies:
@@ -3383,12 +3386,12 @@ snapshots:
 
   "@aws-cdk/asset-node-proxy-agent-v6@2.1.2": {}
 
-  "@aws-cdk/aws-lambda-go-alpha@2.262.0-alpha.0(aws-cdk-lib@2.262.0(constructs@10.7.1))(constructs@10.7.1)":
+  "@aws-cdk/aws-lambda-go-alpha@2.262.1-alpha.0(aws-cdk-lib@2.262.1(constructs@10.7.1))(constructs@10.7.1)":
     dependencies:
-      aws-cdk-lib: 2.262.0(constructs@10.7.1)
+      aws-cdk-lib: 2.262.1(constructs@10.7.1)
       constructs: 10.7.1
 
-  "@aws-cdk/cloud-assembly-schema@54.13.0": {}
+  "@aws-cdk/cloud-assembly-schema@54.14.0": {}
 
   "@aws-lambda-powertools/commons@2.34.0":
     dependencies:
@@ -3775,21 +3778,21 @@ snapshots:
 
   "@flit/accepted-language@0.1.0": {}
 
-  "@flit/cdk-pipeline@2.6.0(aws-cdk-lib@2.262.0(constructs@10.7.1))(constructs@10.7.1)":
+  "@flit/cdk-pipeline@2.6.0(aws-cdk-lib@2.262.1(constructs@10.7.1))(constructs@10.7.1)":
     dependencies:
-      aws-cdk-lib: 2.262.0(constructs@10.7.1)
+      aws-cdk-lib: 2.262.1(constructs@10.7.1)
       constructs: 10.7.1
 
   "@flit/svelte-form@2.5.1":
     dependencies:
       fast-deep-equal: 3.1.3
 
-  "@flit/sveltekit-adapter-cdk@2.5.0(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))(constructs@10.7.1)(svelte@5.56.7)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6))":
+  "@flit/sveltekit-adapter-cdk@2.5.0(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))(constructs@10.7.1)(svelte@5.56.8)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0))":
     dependencies:
-      "@sveltejs/kit": 2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))(svelte@5.56.7)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6))
+      "@sveltejs/kit": 2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))(svelte@5.56.8)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0))
       "@types/aws-lambda": 8.10.162
       "@types/node": 26.1.1
-      aws-cdk-lib: 2.262.0(constructs@10.7.1)
+      aws-cdk-lib: 2.262.1(constructs@10.7.1)
     transitivePeerDependencies:
       - "@opentelemetry/api"
       - "@sveltejs/vite-plugin-svelte"
@@ -3995,25 +3998,25 @@ snapshots:
 
   "@rolldown/pluginutils@1.0.1": {}
 
-  "@sentry/browser-utils@10.67.0":
+  "@sentry/browser-utils@10.68.0":
     dependencies:
       "@sentry/conventions": 0.16.0
-      "@sentry/core": 10.67.0
+      "@sentry/core": 10.68.0
 
-  "@sentry/browser@10.67.0":
+  "@sentry/browser@10.68.0":
     dependencies:
-      "@sentry/browser-utils": 10.67.0
+      "@sentry/browser-utils": 10.68.0
       "@sentry/conventions": 0.16.0
-      "@sentry/core": 10.67.0
-      "@sentry/feedback": 10.67.0
-      "@sentry/replay": 10.67.0
-      "@sentry/replay-canvas": 10.67.0
+      "@sentry/core": 10.68.0
+      "@sentry/feedback": 10.68.0
+      "@sentry/replay": 10.68.0
+      "@sentry/replay-canvas": 10.68.0
 
-  "@sentry/bundler-plugins@10.67.0":
+  "@sentry/bundler-plugins@10.68.0":
     dependencies:
       "@babel/core": 7.29.7
       "@sentry/cli": 2.58.6
-      "@sentry/core": 10.67.0
+      "@sentry/core": 10.68.0
       dotenv: 17.4.2
       find-up: 5.0.0
       glob: 13.0.6
@@ -4066,32 +4069,30 @@ snapshots:
       - encoding
       - supports-color
 
-  "@sentry/cloudflare@10.67.0(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))":
+  "@sentry/cloudflare@10.68.0":
     dependencies:
       "@opentelemetry/api": 1.9.1
-      "@sentry/core": 10.67.0
-      "@sentry/node": 10.67.0(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))
-      "@sentry/server-utils": 10.67.0
+      "@sentry/core": 10.68.0
+      "@sentry/server-utils": 10.68.0
+      magic-string: 0.30.21
     transitivePeerDependencies:
-      - "@opentelemetry/core"
-      - "@opentelemetry/exporter-trace-otlp-http"
       - supports-color
 
   "@sentry/conventions@0.16.0": {}
 
-  "@sentry/core@10.67.0":
+  "@sentry/core@10.68.0":
     dependencies:
       "@sentry/conventions": 0.16.0
 
-  "@sentry/feedback@10.67.0":
+  "@sentry/feedback@10.68.0":
     dependencies:
-      "@sentry/core": 10.67.0
+      "@sentry/core": 10.68.0
 
-  "@sentry/node-core@10.67.0(@opentelemetry/api@1.9.1)(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/instrumentation@0.220.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))":
+  "@sentry/node-core@10.68.0(@opentelemetry/api@1.9.1)(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/instrumentation@0.220.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))":
     dependencies:
       "@sentry/conventions": 0.16.0
-      "@sentry/core": 10.67.0
-      "@sentry/opentelemetry": 10.67.0(@opentelemetry/api@1.9.1)(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))
+      "@sentry/core": 10.68.0
+      "@sentry/opentelemetry": 10.68.0(@opentelemetry/api@1.9.1)(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))
       import-in-the-middle: 3.3.2
     optionalDependencies:
       "@opentelemetry/api": 1.9.1
@@ -4099,71 +4100,72 @@ snapshots:
       "@opentelemetry/instrumentation": 0.220.0(@opentelemetry/api@1.9.1)
       "@opentelemetry/sdk-trace-base": 2.10.0(@opentelemetry/api@1.9.1)
 
-  "@sentry/node@10.67.0(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))":
+  "@sentry/node@10.68.0(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))":
     dependencies:
       "@opentelemetry/api": 1.9.1
       "@opentelemetry/instrumentation": 0.220.0(@opentelemetry/api@1.9.1)
       "@opentelemetry/sdk-trace-base": 2.10.0(@opentelemetry/api@1.9.1)
       "@sentry/conventions": 0.16.0
-      "@sentry/core": 10.67.0
-      "@sentry/node-core": 10.67.0(@opentelemetry/api@1.9.1)(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/instrumentation@0.220.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))
-      "@sentry/opentelemetry": 10.67.0(@opentelemetry/api@1.9.1)(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))
-      "@sentry/server-utils": 10.67.0
+      "@sentry/core": 10.68.0
+      "@sentry/node-core": 10.68.0(@opentelemetry/api@1.9.1)(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/instrumentation@0.220.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))
+      "@sentry/opentelemetry": 10.68.0(@opentelemetry/api@1.9.1)(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))
+      "@sentry/server-utils": 10.68.0
       import-in-the-middle: 3.3.2
     transitivePeerDependencies:
       - "@opentelemetry/core"
       - "@opentelemetry/exporter-trace-otlp-http"
       - supports-color
 
-  "@sentry/opentelemetry@10.67.0(@opentelemetry/api@1.9.1)(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))":
+  "@sentry/opentelemetry@10.68.0(@opentelemetry/api@1.9.1)(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))":
     dependencies:
       "@opentelemetry/api": 1.9.1
       "@opentelemetry/core": 2.10.0(@opentelemetry/api@1.9.1)
       "@opentelemetry/sdk-trace-base": 2.10.0(@opentelemetry/api@1.9.1)
       "@sentry/conventions": 0.16.0
-      "@sentry/core": 10.67.0
+      "@sentry/core": 10.68.0
 
-  "@sentry/replay-canvas@10.67.0":
+  "@sentry/replay-canvas@10.68.0":
     dependencies:
-      "@sentry/core": 10.67.0
-      "@sentry/replay": 10.67.0
+      "@sentry/core": 10.68.0
+      "@sentry/replay": 10.68.0
 
-  "@sentry/replay@10.67.0":
+  "@sentry/replay@10.68.0":
     dependencies:
-      "@sentry/browser-utils": 10.67.0
-      "@sentry/core": 10.67.0
+      "@sentry/browser-utils": 10.68.0
+      "@sentry/core": 10.68.0
 
-  "@sentry/server-utils@10.67.0":
+  "@sentry/server-utils@10.68.0":
     dependencies:
-      "@apm-js-collab/code-transformer-bundler-plugins": 0.7.2
+      "@apm-js-collab/code-transformer-bundler-plugins": 0.7.1
       "@apm-js-collab/tracing-hooks": 0.13.0
       "@sentry/conventions": 0.16.0
-      "@sentry/core": 10.67.0
+      "@sentry/core": 10.68.0
+      meriyah: 6.1.4
     transitivePeerDependencies:
       - supports-color
 
-  "@sentry/svelte@10.67.0(svelte@5.56.7)":
+  "@sentry/svelte@10.68.0(svelte@5.56.8)":
     dependencies:
-      "@sentry/browser": 10.67.0
-      "@sentry/core": 10.67.0
+      "@sentry/browser": 10.68.0
+      "@sentry/core": 10.68.0
       magic-string: 0.30.21
-      svelte: 5.56.7
+      svelte: 5.56.8
 
-  "@sentry/sveltekit@10.67.0(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@sveltejs/kit@2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))(svelte@5.56.7)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6))":
+  "@sentry/sveltekit@10.68.0(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@sveltejs/kit@2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))(svelte@5.56.8)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0))":
     dependencies:
-      "@sentry/cloudflare": 10.67.0(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))
+      "@sentry/cloudflare": 10.68.0
       "@sentry/conventions": 0.16.0
-      "@sentry/core": 10.67.0
-      "@sentry/node": 10.67.0(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))
-      "@sentry/svelte": 10.67.0(svelte@5.56.7)
+      "@sentry/core": 10.68.0
+      "@sentry/node": 10.68.0(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))
+      "@sentry/svelte": 10.68.0(svelte@5.56.8)
       "@sentry/vite-plugin": 5.4.0
       "@sveltejs/acorn-typescript": 1.0.11(acorn@8.17.0)
-      "@sveltejs/kit": 2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))(svelte@5.56.7)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6))
+      "@sveltejs/kit": 2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))(svelte@5.56.8)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0))
       acorn: 8.17.0
       magic-string: 0.30.21
       sorcery: 1.0.0
     optionalDependencies:
-      vite: 8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)
+      vite: 8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)
     transitivePeerDependencies:
       - "@cloudflare/workers-types"
       - "@opentelemetry/core"
@@ -4173,10 +4175,11 @@ snapshots:
       - supports-color
       - svelte
       - webpack
+      - wrangler
 
   "@sentry/vite-plugin@5.4.0":
     dependencies:
-      "@sentry/bundler-plugins": 10.67.0
+      "@sentry/bundler-plugins": 10.68.0
     transitivePeerDependencies:
       - encoding
       - rollup
@@ -4196,30 +4199,30 @@ snapshots:
 
   "@standard-schema/spec@1.1.0": {}
 
-  "@svelte-put/inline-svg@4.0.2(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6))":
+  "@svelte-put/inline-svg@4.0.2(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0))":
     dependencies:
       hast-util-to-html: 9.0.5
       lodash.debounce: 4.0.8
       magic-string: 0.30.21
-      svelte: 5.56.7
-      svelte-parse-markup: 0.1.5(svelte@5.56.7)
+      svelte: 5.56.8
+      svelte-parse-markup: 0.1.5(svelte@5.56.8)
       svg-parser: 2.0.4
-      vite: 8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)
+      vite: 8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)
       zimmerframe: 1.1.4
 
   "@sveltejs/acorn-typescript@1.0.11(acorn@8.17.0)":
     dependencies:
       acorn: 8.17.0
 
-  "@sveltejs/adapter-static@3.0.10(@sveltejs/kit@2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))(svelte@5.56.7)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))":
+  "@sveltejs/adapter-static@3.0.10(@sveltejs/kit@2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))(svelte@5.56.8)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))":
     dependencies:
-      "@sveltejs/kit": 2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))(svelte@5.56.7)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6))
+      "@sveltejs/kit": 2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))(svelte@5.56.8)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0))
 
-  "@sveltejs/kit@2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))(svelte@5.56.7)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6))":
+  "@sveltejs/kit@2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))(svelte@5.56.8)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0))":
     dependencies:
       "@standard-schema/spec": 1.1.0
       "@sveltejs/acorn-typescript": 1.0.11(acorn@8.17.0)
-      "@sveltejs/vite-plugin-svelte": 7.2.0(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6))
+      "@sveltejs/vite-plugin-svelte": 7.2.0(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0))
       "@types/cookie": 0.6.0
       acorn: 8.17.0
       cookie: 0.6.0
@@ -4230,39 +4233,39 @@ snapshots:
       mrmime: 2.0.1
       set-cookie-parser: 3.1.2
       sirv: 3.0.2
-      svelte: 5.56.7
-      vite: 8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)
+      svelte: 5.56.8
+      vite: 8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)
     optionalDependencies:
       "@opentelemetry/api": 1.9.1
       typescript: 6.0.3
 
-  "@sveltejs/load-config@0.2.0": {}
+  "@sveltejs/load-config@0.2.1": {}
 
-  "@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6))":
+  "@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0))":
     dependencies:
       deepmerge: 4.3.1
       magic-string: 0.30.21
       obug: 2.1.4
-      svelte: 5.56.7
-      vite: 8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)
-      vitefu: 1.1.3(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6))
+      svelte: 5.56.8
+      vite: 8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)
+      vitefu: 1.1.3(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0))
 
-  "@turbo/darwin-64@2.10.6":
+  "@turbo/darwin-64@2.10.7":
     optional: true
 
-  "@turbo/darwin-arm64@2.10.6":
+  "@turbo/darwin-arm64@2.10.7":
     optional: true
 
-  "@turbo/linux-64@2.10.6":
+  "@turbo/linux-64@2.10.7":
     optional: true
 
-  "@turbo/linux-arm64@2.10.6":
+  "@turbo/linux-arm64@2.10.7":
     optional: true
 
-  "@turbo/windows-64@2.10.6":
+  "@turbo/windows-64@2.10.7":
     optional: true
 
-  "@turbo/windows-arm64@2.10.6":
+  "@turbo/windows-arm64@2.10.7":
     optional: true
 
   "@tybys/wasm-util@0.10.3":
@@ -4335,15 +4338,15 @@ snapshots:
       validator: 13.15.35
     optional: true
 
-  "@vitejs/plugin-basic-ssl@2.3.0(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6))":
+  "@vitejs/plugin-basic-ssl@2.3.0(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0))":
     dependencies:
-      vite: 8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)
+      vite: 8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)
 
   "@workflow/serde@4.1.0": {}
 
-  "@wuchale/svelte@0.20.5(svelte@5.56.7)":
+  "@wuchale/svelte@0.20.5(svelte@5.56.8)":
     dependencies:
-      svelte: 5.56.7
+      svelte: 5.56.8
       wuchale: 0.25.6
 
   acorn@8.17.0: {}
@@ -4354,9 +4357,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ai@7.0.36(zod@4.4.3):
+  ai@7.0.37(zod@4.4.3):
     dependencies:
-      "@ai-sdk/gateway": 4.0.27(zod@4.4.3)
+      "@ai-sdk/gateway": 4.0.28(zod@4.4.3)
       "@ai-sdk/provider": 4.0.3
       "@ai-sdk/provider-utils": 5.0.12(zod@4.4.3)
       zod: 4.4.3
@@ -4377,14 +4380,14 @@ snapshots:
 
   astring@1.9.0: {}
 
-  aws-cdk-lib@2.262.0(constructs@10.7.1):
+  aws-cdk-lib@2.262.1(constructs@10.7.1):
     dependencies:
       "@aws-cdk/asset-awscli-v1": 2.2.282
       "@aws-cdk/asset-node-proxy-agent-v6": 2.1.2
-      "@aws-cdk/cloud-assembly-schema": 54.13.0
+      "@aws-cdk/cloud-assembly-schema": 54.14.0
       constructs: 10.7.1
 
-  aws-cdk@2.1132.1: {}
+  aws-cdk@2.1133.0: {}
 
   axobject-query@4.1.0: {}
 
@@ -4392,7 +4395,7 @@ snapshots:
 
   baseline-browser-mapping@2.11.1: {}
 
-  brace-expansion@5.0.7:
+  brace-expansion@5.0.8:
     dependencies:
       balanced-match: 4.0.4
 
@@ -4400,7 +4403,7 @@ snapshots:
     dependencies:
       baseline-browser-mapping: 2.11.1
       caniuse-lite: 1.0.30001806
-      electron-to-chromium: 1.5.395
+      electron-to-chromium: 1.5.396
       node-releases: 2.0.51
       update-browserslist-db: 1.2.3(browserslist@4.28.7)
 
@@ -4476,7 +4479,7 @@ snapshots:
       fast-check: 3.23.2
     optional: true
 
-  electron-to-chromium@1.5.395: {}
+  electron-to-chromium@1.5.396: {}
 
   empathic@2.0.1: {}
 
@@ -4745,7 +4748,7 @@ snapshots:
 
   minimatch@10.2.5:
     dependencies:
-      brace-expansion: 5.0.7
+      brace-expansion: 5.0.8
 
   minimist@1.2.8: {}
 
@@ -4798,7 +4801,7 @@ snapshots:
 
   pofile@1.1.4: {}
 
-  postcss@8.5.22:
+  postcss@8.5.23:
     dependencies:
       nanoid: 3.3.16
       picocolors: 1.1.1
@@ -4810,10 +4813,10 @@ snapshots:
     optionalDependencies:
       prettier: 3.9.6
 
-  prettier-plugin-svelte@4.1.1(prettier@3.9.6)(svelte@5.56.7):
+  prettier-plugin-svelte@4.1.1(prettier@3.9.6)(svelte@5.56.8):
     dependencies:
       prettier: 3.9.6
-      svelte: 5.56.7
+      svelte: 5.56.8
 
   prettier@3.9.6: {}
 
@@ -4865,7 +4868,7 @@ snapshots:
     dependencies:
       mri: 1.2.0
 
-  sass@1.101.6:
+  sass@1.102.0:
     dependencies:
       chokidar: 5.0.0
       immutable: 5.1.9
@@ -4921,24 +4924,24 @@ snapshots:
   superstruct@2.0.2:
     optional: true
 
-  svelte-check@4.7.3(picomatch@4.0.5)(svelte@5.56.7)(typescript@6.0.3):
+  svelte-check@4.7.3(picomatch@4.0.5)(svelte@5.56.8)(typescript@6.0.3):
     dependencies:
       "@jridgewell/trace-mapping": 0.3.31
-      "@sveltejs/load-config": 0.2.0
+      "@sveltejs/load-config": 0.2.1
       chokidar: 4.0.3
       fdir: 6.5.0(picomatch@4.0.5)
       picocolors: 1.1.1
       sade: 1.8.1
-      svelte: 5.56.7
+      svelte: 5.56.8
       typescript: 6.0.3
     transitivePeerDependencies:
       - picomatch
 
-  svelte-parse-markup@0.1.5(svelte@5.56.7):
+  svelte-parse-markup@0.1.5(svelte@5.56.8):
     dependencies:
-      svelte: 5.56.7
+      svelte: 5.56.8
 
-  svelte@5.56.7:
+  svelte@5.56.8:
     dependencies:
       "@jridgewell/remapping": 2.3.5
       "@jridgewell/sourcemap-codec": 1.5.5
@@ -4959,12 +4962,12 @@ snapshots:
     transitivePeerDependencies:
       - "@typescript-eslint/types"
 
-  sveltekit-superforms@2.30.2(@sveltejs/kit@2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))(svelte@5.56.7)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))(svelte@5.56.7)(typescript@6.0.3):
+  sveltekit-superforms@2.30.2(@sveltejs/kit@2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))(svelte@5.56.8)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))(svelte@5.56.8)(typescript@6.0.3):
     dependencies:
-      "@sveltejs/kit": 2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.7)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)))(svelte@5.56.7)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6))
+      "@sveltejs/kit": 2.70.1(@opentelemetry/api@1.9.1)(@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.8)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)))(svelte@5.56.8)(typescript@6.0.3)(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0))
       devalue: 5.8.2
       memoize-weak: 1.0.2
-      svelte: 5.56.7
+      svelte: 5.56.8
       ts-deepmerge: 8.0.0
     optionalDependencies:
       "@exodus/schemasafe": 1.3.0
@@ -4978,7 +4981,7 @@ snapshots:
       joi: 17.13.4
       json-schema-to-ts: 3.1.1
       superstruct: 2.0.2
-      typebox: 1.3.6
+      typebox: 1.3.8
       valibot: 1.4.2(typescript@6.0.3)
       yup: 1.7.1
       zod: 4.4.3
@@ -5019,19 +5022,19 @@ snapshots:
   tslib@2.8.1:
     optional: true
 
-  turbo@2.10.6:
+  turbo@2.10.7:
     optionalDependencies:
-      "@turbo/darwin-64": 2.10.6
-      "@turbo/darwin-arm64": 2.10.6
-      "@turbo/linux-64": 2.10.6
-      "@turbo/linux-arm64": 2.10.6
-      "@turbo/windows-64": 2.10.6
-      "@turbo/windows-arm64": 2.10.6
+      "@turbo/darwin-64": 2.10.7
+      "@turbo/darwin-arm64": 2.10.7
+      "@turbo/linux-64": 2.10.7
+      "@turbo/linux-arm64": 2.10.7
+      "@turbo/windows-64": 2.10.7
+      "@turbo/windows-arm64": 2.10.7
 
   type-fest@2.19.0:
     optional: true
 
-  typebox@1.3.6:
+  typebox@1.3.8:
     optional: true
 
   typescript@6.0.3: {}
@@ -5085,22 +5088,22 @@ snapshots:
       "@types/unist": 3.0.3
       vfile-message: 4.0.3
 
-  vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6):
+  vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.5
-      postcss: 8.5.22
+      postcss: 8.5.23
       rolldown: 1.1.5
       tinyglobby: 0.2.17
     optionalDependencies:
       "@types/node": 26.1.1
       esbuild: 0.28.1
       fsevents: 2.3.3
-      sass: 1.101.6
+      sass: 1.102.0
 
-  vitefu@1.1.3(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)):
+  vitefu@1.1.3(vite@8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)):
     optionalDependencies:
-      vite: 8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.101.6)
+      vite: 8.1.5(@types/node@26.1.1)(esbuild@0.28.1)(sass@1.102.0)
 
   webidl-conversions@3.0.1: {}
 

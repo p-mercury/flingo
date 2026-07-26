@@ -8,9 +8,10 @@ allowBuilds:
   "@sentry/cli": false
   esbuild: false
 minimumReleaseAgeExclude:
-  - "@ai-sdk/openai@4.0.19"
-  - "@aws-cdk/aws-lambda-go-alpha@2.262.0-alpha.0"
-  - "@flit/sveltekit-adapter-cdk@2.5.0"
-  - ai@7.0.36
-  - aws-cdk-lib@2.262.0
-  - sass@1.101.6
+  - "@turbo/darwin-64@2.10.7"
+  - "@turbo/darwin-arm64@2.10.7"
+  - "@turbo/linux-64@2.10.7"
+  - "@turbo/linux-arm64@2.10.7"
+  - "@turbo/windows-64@2.10.7"
+  - "@turbo/windows-arm64@2.10.7"
+  - turbo@2.10.7
